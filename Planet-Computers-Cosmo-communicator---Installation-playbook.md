@@ -1,7 +1,3 @@
-## Planet Computers Cosmo communicator - Installation playbook
-
----
-
 */!\ This is still for advanced user. Use with caution.*
 
 */!\ v2 of the repo to support Linux V4*
